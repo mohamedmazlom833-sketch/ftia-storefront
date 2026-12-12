@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVAFORM — Checkout</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'light-primary': '#A43E00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FF6B1A',
+        'light-on-primary-container': '#2A0C00',
+        'light-secondary': '#006591',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#39B8FD',
+        'light-on-secondary-container': '#002B40',
+        'light-tertiary': '#006493',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#1A1C21',
+        'light-surface': '#F9F9FF',
+        'light-surface-container-low': '#F3F3FA',
+        'light-surface-container': '#EDEDF4',
+        'light-surface-container-high': '#E8E7EF',
+        'light-surface-container-highest': '#E2E2E9',
+        'light-on-surface': '#1A1C21',
+        'light-on-surface-variant': '#5A4137',
+        'light-outline': '#8E7165',
+        'light-outline-variant': '#D4C2BA',
+        'dark-primary': '#FFB596',
+        'dark-on-primary': '#581E00',
+        'dark-primary-container': '#FF6B1A',
+        'dark-on-primary-container': '#260A00',
+        'dark-secondary': '#89CEFF',
+        'dark-on-secondary': '#00344D',
+        'dark-secondary-container': '#00A2E6',
+        'dark-on-secondary-container': '#002236',
+        'dark-tertiary': '#8DCDFF',
+        'dark-on-tertiary': '#00344F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#111318',
+        'dark-on-background': '#E2E2E9',
+        'dark-surface': '#111318',
+        'dark-surface-container-lowest': '#0C0E13',
+        'dark-surface-container-low': '#1A1C21',
+        'dark-surface-container': '#1E2025',
+        'dark-surface-container-high': '#282A2F',
+        'dark-surface-container-highest': '#33353A',
+        'dark-on-surface': '#E2E2E9',
+        'dark-on-surface-variant': '#C6C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#45474C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Contextual Task-Flow Header -->
+    <header class="bg-dark-surface border-b border-dark-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="../storefront-home/NovaformStorefront.html" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Back to Storefront</span>
+        </a>
+
+        <a href="../storefront-home/NovaformStorefront.html" class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-8 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+          </div>
+          <span class="font-headline text-title-lg text-dark-on-surface tracking-tight">NOVAFORM</span>
+        </a>
+
+        <div class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-dark-secondary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+          <span>256-Bit Encrypted</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-gutter-xl lg:py-section">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin">
+
+        <div id="checkoutHeader" class="mb-gutter-xl">
+          <p class="font-mono text-mono-sm text-dark-secondary mb-1" data-design-text-token="mono-sm">SECURE CHECKOUT</p>
+          <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Complete Your Order</h1>
+        </div>
+
+        <!-- Order Confirmed State (Hidden until submit) -->
+        <section id="confirmationPanel" class="hidden rounded-md bg-dark-surface-container border border-success p-gutter-xl max-w-2xl mx-auto text-center">
+          <div class="w-14 h-14 rounded-full bg-success text-on-success flex items-center justify-center mx-auto mb-gutter-md">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check</span>
+          </div>
+          <p class="font-mono text-mono-sm text-dark-secondary mb-1">ORDER #NV-84920</p>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-md text-dark-on-surface mb-gutter-sm">Order Confirmed</h2>
+          <p class="font-body text-body-md text-dark-on-surface-variant mb-gutter-lg">
+            Your NOVAFORM hardware is queued for dispatch. Tracking telemetry has been sent to your email.
+          </p>
+          <a href="../storefront-home/NovaformStorefront.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Return to Storefront</span>
+          </a>
+        </section>
+
+        <!-- Active Checkout Grid -->
+        <form id="checkoutForm" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Column: Shipping & Payment -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+            <!-- Shipping Address -->
+            <section class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg">
+              <h2 class="font-title text-title-lg text-dark-on-surface mb-gutter-md">01 / Shipping Information</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Full Name</span>
+                  <input type="text" required value="Alex Mercer" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-0">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Email Address</span>
+                  <input type="email" required value="alex@studio.io" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-0">
+                </label>
+                <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Street Address</span>
+                  <input type="text" required value="742 Evergreen Terrace, Suite 4B" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-0">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">City</span>
+                  <input type="text" required value="San Francisco" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-0">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Postal Code</span>
+                  <input type="text" required value="94107" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-0">
+                </label>
+              </div>
+
+              <!-- Delivery Speed -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md mt-gutter-lg pt-gutter-md border-t border-dark-outline-variant">
+                <label class="flex items-center justify-between p-3 rounded bg-dark-surface-container-low border border-dark-primary cursor-pointer">
+                  <div class="flex items-center gap-gutter-sm">
+                    <input type="radio" name="shipping" value="0" checked class="text-dark-primary-container focus:ring-0">
+                    <div>
+                      <p class="font-label text-label-lg text-dark-on-surface">Standard Courier</p>
+                      <p class="font-body text-label-sm text-dark-on-surface-variant">3–5 business days</p>
+                    </div>
+                  </div>
+                  <span class="font-mono text-mono-md text-success">FREE</span>
+                </label>
+                <label class="flex items-center justify-between p-3 rounded bg-dark-surface-container-low border border-dark-outline-variant cursor-pointer">
+                  <div class="flex items-center gap-gutter-sm">
+                    <input type="radio" name="shipping" value="18" class="text-dark-primary-container focus:ring-0">
+                    <div>
+                      <p class="font-label text-label-lg text-dark-on-surface">Priority Air</p>
+                      <p class="font-body text-label-sm text-dark-on-surface-variant">Next business day</p>
+                    </div>
+                  </div>
+                  <span class="font-mono text-mono-md text-dark-on-surface tabular-nums">$18.00</span>
+                </label>
+              </div>
+            </section>
+
+            <!-- Payment Details -->
+            <section class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <h2 class="font-title text-title-lg text-dark-on-surface">02 / Payment Method</h2>
+                <span class="font-mono text-mono-sm text-dark-on-surface-variant">VISA · MC · AMEX</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Card Number</span>
+                  <input id="cardNumber" type="text" required maxlength="19" placeholder="4532 •••• •••• 8841" value="4532 8910 3340 8841" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-0">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Expiry Date</span>
+                  <input type="text" required maxlength="5" placeholder="MM/YY" value="09/29" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-0">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Security Code (CVC)</span>
+                  <input type="text" required maxlength="4" placeholder="123" value="412" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-0">
+                </label>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Column: Order Summary -->
+          <aside class="lg:col-span-5 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+            <h2 class="font-title text-title-lg text-dark-on-surface">Order Summary</h2>
+
+            <div id="summaryItems" class="flex flex-col gap-gutter-md"></div>
+
+            <!-- Promo Code -->
+            <div class="flex gap-gutter-sm pt-gutter-md border-t border-dark-outline-variant">
+              <input id="promoInput" type="text" placeholder="Promo code (try NOVA15)" class="flex-1 rounded bg-dark-surface-container-low border border-dark-outline-variant px-3 py-2 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0">
+              <button id="applyPromoBtn" type="button" class="px-gutter-md py-2 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-lg hover:border-dark-primary">
+                Apply
+              </button>
+            </div>
+            <p id="promoFeedback" class="hidden font-mono text-mono-sm text-success">15% bundle discount applied (NOVA15).</p>
+
+            <!-- Totals -->
+            <dl class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-dark-outline-variant font-body text-body-md">
+              <div class="flex items-center justify-between text-dark-on-surface-variant">
+                <dt>Subtotal</dt>
+                <dd id="sumSubtotal" class="font-mono tabular-nums text-dark-on-surface">$0.00</dd>
+              </div>
+              <div class="flex items-center justify-between text-dark-on-surface-variant">
+                <dt>Shipping</dt>
+                <dd id="sumShipping" class="font-mono tabular-nums text-dark-on-surface">$0.00</dd>
+              </div>
+              <div id="discountRow" class="hidden items-center justify-between text-success">
+                <dt>Promo Discount</dt>
+                <dd id="sumDiscount" class="font-mono tabular-nums">-$0.00</dd>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant">
+                <dt class="font-title text-title-lg text-dark-on-surface">Total</dt>
+                <dd id="sumTotal" class="font-mono text-headline-md text-dark-on-surface tabular-nums">$0.00</dd>
+              </div>
+            </dl>
+
+            <button id="payBtn" type="submit" class="w-full py-3.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span id="payBtnText" class="font-label text-label-lg" data-design-text-token="label-lg">Pay $627.00</span>
+            </button>
+
+            <div class="flex items-center justify-center gap-gutter-md text-label-sm text-dark-on-surface-variant">
+              <span class="inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-title-md text-dark-secondary" aria-hidden="true">verified_user</span>
+                <span>Lifetime Guarantee</span>
+              </span>
+              <span class="inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-title-md text-dark-secondary" aria-hidden="true">replay</span>
+                <span>30-Day Returns</span>
+              </span>
+            </div>
+          </aside>
+
+        </form>
+      </div>
+    </main>
+
+  </div>
+
+  <script data-stitch-original-script="21798524e2d67eca===../../images/prod_mouse.jpg|||b3fc15d6fc6b248f===../../images/prod_keyboard.jpg|||d458d9aaf1e4dc76===../../images/prod_headphones.jpg">
+    let items = [
+      { id: 'mouse-g502', name: 'Apex G502 Wireless Mouse', meta: '30K Sensor • Obsidian', price: 99.00, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC7XX5-rzJTPnxH54GNpWrpju8Ho48IbnqFwfScvllw1CcZiyp0aSHxTcvFQvIOSjZwICGTgBxF3PVlBtr4SHdFBbWrk9udVkSyzDjkDTX4m-XAAqplsg7-ZWOw3TeQ9GQ3hOC31j-g9wLTz9IgtX2kwswd9kGQqKxeX_S9rdUkLxSrTj6l9x0VkZJkAZfL1UqK1cTLZitkrhdWlWaoifTYVbj2MLSYr6mZl4JZOsQaOqU' },
+      { id: 'kb-kf80', name: 'KF-80 CNC Mechanical Keyboard', meta: 'Linear 45g • Aluminum', price: 249.00, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD2yLKqjga86AyQEnPDKYyLAN7miEDoZrHNJFDQpigM-0c46mtP61m94Wc88nedmKkPWrxAn5pHFjLBsyj-i2Ffx1_6eMyrN_md6wikO-a0eiGxSfQZsE2z33mafSvzXcKbBZ01cAAXGuf7ZL_GZGIDdTz2Zo_I5PuP9XvoEQpHtYeNOrFnbTgRo9-zdcxd6Ty8fAvSTo5YzUyTBXHCNnjmLBtH91k5GXtx86rcry5Yx5RJ7R0' },
+      { id: 'hp-anc1', name: 'Studio One ANC Headphones', meta: 'Spatial Audio • Charcoal', price: 279.00, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBRIiJ9VdJDLwqFUFafdddmCXQaOzSEUTxGI-nVaIDMb7ScXerIfO9GriFD3soSaMkpguUW-7JxVqG0iiKQZUaw52lvGA1q9d3-fBqoaA6QeBFpumm7Ho8cSMr5Pu6VQ7x9fJRrpE0KSXvl3OJfijJCtlFjbhcopxmx9OgjpXytm-lKwngQzcW-_sf5KHf_Uzy7PwN-PNPUIsLlX1wzcxJybThrg_e4Akzvm6Qw_FFK56I_k4hgQzEW' }
+    ];
+    let shippingCost = 0;
+    let discountRate = 0;
+
+    function renderSummary() {
+      const container = document.getElementById('summaryItems');
+      container.innerHTML = items.map(item => `
+        <div class="flex items-center gap-gutter-md p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant">
+          <img src="${item.img}" alt="${item.name}" class="w-14 h-14 rounded object-cover shrink-0">
+          <div class="flex-1 min-w-0">
+            <p class="font-title text-title-md text-dark-on-surface truncate">${item.name}</p>
+            <p class="font-body text-label-sm text-dark-on-surface-variant">${item.meta}</p>
+          </div>
+          <div class="flex items-center gap-1">
+            <button type="button" onclick="adjustQty('${item.id}', -1)" class="w-7 h-7 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">-</button>
+            <span class="w-5 text-center font-mono text-mono-sm tabular-nums">${item.qty}</span>
+            <button type="button" onclick="adjustQty('${item.id}', 1)" class="w-7 h-7 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">+</button>
+          </div>
+          <span class="font-mono text-mono-md text-dark-on-surface tabular-nums">$${(item.price * item.qty).toFixed(2)}</span>
+        </div>
+      `).join('');
+
+      const subtotal = items.reduce((s, i) => s + i.price * i.qty, 0);
+      const discount = subtotal * discountRate;
+      const total = Math.max(0, subtotal - discount + shippingCost);
+
+      document.getElementById('sumSubtotal').textContent = `$${subtotal.toFixed(2)}`;
+      document.getElementById('sumShipping').textContent = shippingCost === 0 ? 'FREE' : `$${shippingCost.toFixed(2)}`;
+      document.getElementById('sumDiscount').textContent = `-$${discount.toFixed(2)}`;
+      document.getElementById('discountRow').classList.toggle('hidden', discountRate === 0);
+      document.getElementById('discountRow').classList.toggle('flex', discountRate > 0);
+      document.getElementById('sumTotal').textContent = `$${total.toFixed(2)}`;
+      document.getElementById('payBtnText').textContent = `Pay $${total.toFixed(2)}`;
+    }
+
+    function adjustQty(id, delta) {
+      const target = items.find(i => i.id === id);
+      if (!target) return;
+      target.qty = Math.max(1, target.qty + delta);
+      renderSummary();
+    }
+
+    document.querySelectorAll('input[name="shipping"]').forEach(radio => {
+      radio.addEventListener('change', (e) => {
+        shippingCost = Number(e.target.value);
+        renderSummary();
+      });
+    });
+
+    document.getElementById('applyPromoBtn').addEventListener('click', () => {
+      const code = document.getElementById('promoInput').value.trim().toUpperCase();
+      if (code === 'NOVA15') {
+        discountRate = 0.15;
+        document.getElementById('promoFeedback').classList.remove('hidden');
+        renderSummary();
+      }
+    });
+
+    document.getElementById('checkoutForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('checkoutForm').classList.add('hidden');
+      document.getElementById('checkoutHeader').classList.add('hidden');
+      document.getElementById('confirmationPanel').classList.remove('hidden');
+    });
+
+    renderSummary();
+  </script>
+
+
+</body></html>

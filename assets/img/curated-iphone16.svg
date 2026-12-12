@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Apple iPhone 16 dual camera smartphone technical render">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E2025"/><stop offset="1" stop-color="#0C0E13"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6C8FC7"/><stop offset=".5" stop-color="#3C5D92"/><stop offset="1" stop-color="#253B61"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B0D12"/><stop offset="1" stop-color="#151820"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00A2E6" stop-opacity=".3"/><stop offset="1" stop-color="#00A2E6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#45474C" stroke-opacity=".22" stroke-width="1"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#grid)"/>
+  <ellipse cx="400" cy="440" rx="300" ry="250" fill="url(#glow)"/>
+  <ellipse cx="400" cy="708" rx="150" ry="22" fill="#000" opacity=".55" filter="url(#blur)"/>
+  <rect x="286" y="112" width="228" height="574" rx="46" fill="url(#body)" stroke="#8CADD9" stroke-width="2"/>
+  <rect x="296" y="122" width="208" height="554" rx="38" fill="url(#screen)" stroke="#0A0C11" stroke-width="3"/>
+  <rect x="372" y="138" width="76" height="20" rx="10" fill="#05070A"/>
+  <rect x="308" y="166" width="96" height="150" rx="26" fill="#2B456E" stroke="#5576A8" stroke-width="1.5"/>
+  <circle cx="338" cy="204" r="20" fill="#0B0D12" stroke="#6C8FC7" stroke-width="3"/>
+  <circle cx="338" cy="204" r="8" fill="#16324F"/>
+  <circle cx="338" cy="268" r="20" fill="#0B0D12" stroke="#6C8FC7" stroke-width="3"/>
+  <circle cx="338" cy="268" r="8" fill="#16324F"/>
+  <circle cx="386" cy="188" r="7" fill="#FFE6B8"/>
+  <path d="M318 430c46-62 116-70 168-18" stroke="#00A2E6" stroke-width="3" stroke-opacity=".55" fill="none"/>
+  <path d="M318 494c46-62 116-70 168-18" stroke="#FF6B1A" stroke-width="3" stroke-opacity=".65" fill="none"/>
+  <circle cx="400" cy="612" r="5" fill="#89CEFF"/>
+  <rect x="526" y="250" width="5" height="74" rx="2.5" fill="#5576A8"/>
+  <rect x="526" y="338" width="5" height="46" rx="2.5" fill="#5576A8"/>
+  <text x="58" y="716" fill="#8F9097" font-family="monospace" font-size="18" letter-spacing="3">APPLE IPHONE 16 / A18</text>
+  <text x="58" y="744" fill="#00A2E6" font-family="monospace" font-size="14" letter-spacing="3">REAL-WORLD PICK · $699.00</text>
+  <text x="742" y="744" fill="#FF6B1A" font-family="monospace" font-size="14" letter-spacing="3" text-anchor="end">FTIA SELECTS</text>
+</svg>

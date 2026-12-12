@@ -1,0 +1,842 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVAFORM — Precision Tech &amp; Custom Hardware Store</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'light-primary': '#A43E00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FF6B1A',
+        'light-on-primary-container': '#2A0C00',
+        'light-secondary': '#006591',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#39B8FD',
+        'light-on-secondary-container': '#002B40',
+        'light-tertiary': '#006493',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#1A1C21',
+        'light-surface': '#F9F9FF',
+        'light-surface-container-low': '#F3F3FA',
+        'light-surface-container': '#EDEDF4',
+        'light-surface-container-high': '#E8E7EF',
+        'light-surface-container-highest': '#E2E2E9',
+        'light-on-surface': '#1A1C21',
+        'light-on-surface-variant': '#5A4137',
+        'light-outline': '#8E7165',
+        'light-outline-variant': '#D4C2BA',
+        'dark-primary': '#FFB596',
+        'dark-on-primary': '#581E00',
+        'dark-primary-container': '#FF6B1A',
+        'dark-on-primary-container': '#260A00',
+        'dark-secondary': '#89CEFF',
+        'dark-on-secondary': '#00344D',
+        'dark-secondary-container': '#00A2E6',
+        'dark-on-secondary-container': '#002236',
+        'dark-tertiary': '#8DCDFF',
+        'dark-on-tertiary': '#00344F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#111318',
+        'dark-on-background': '#E2E2E9',
+        'dark-surface': '#111318',
+        'dark-surface-container-lowest': '#0C0E13',
+        'dark-surface-container-low': '#1A1C21',
+        'dark-surface-container': '#1E2025',
+        'dark-surface-container-high': '#282A2F',
+        'dark-surface-container-highest': '#33353A',
+        'dark-on-surface': '#E2E2E9',
+        'dark-on-surface-variant': '#C6C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#45474C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex flex-wrap items-center gap-gutter-lg text-label-sm text-dark-on-surface-variant">
+          <span class="inline-flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-title-md text-dark-secondary" aria-hidden="true">local_shipping</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Free Express Shipping Over $50</span>
+          </span>
+          <span class="hidden sm:inline-flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-title-md text-dark-secondary" aria-hidden="true">verified_user</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Lifetime Hardware Guarantee</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-title-md text-dark-secondary" aria-hidden="true">support_agent</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">24/7 Engineer Support</span>
+          </span>
+        </div>
+        <div class="flex items-center gap-gutter-md text-label-sm text-dark-on-surface-variant">
+          <a href="#support" class="hover:text-dark-on-surface transition-colors duration-state-change">Track Order</a>
+          <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+          <a href="#support" class="hover:text-dark-on-surface transition-colors duration-state-change">Account</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Sticky Header -->
+    <header class="sticky top-0 z-40 bg-dark-surface border-b border-dark-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <!-- Brand Mark -->
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary rounded-sm">
+          <div class="w-9 h-9 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-dark-on-surface tracking-tight leading-none">NOVAFORM</span>
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant">PRECISION HARDWARE</span>
+          </div>
+        </a>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#top" class="font-label text-label-lg text-dark-primary border-b-2 border-dark-primary pb-1">Home</a>
+          <a href="#catalog" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Shop Gear</a>
+          <a href="#builder" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Gear Builder</a>
+          <a href="#guarantees" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Guarantees</a>
+          <a href="#support" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Support</a>
+        </nav>
+
+        <!-- Search & Cart -->
+        <div class="flex items-center gap-gutter-md flex-1 lg:flex-initial justify-end">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="relative flex items-center w-full max-w-[280px]">
+            <span class="sr-only font-label text-label-sm" data-design-text-token="label-sm">Search products</span>
+            <span class="material-symbols-outlined absolute left-3 text-dark-outline text-title-md" aria-hidden="true">search</span>
+            <input id="searchInput" type="search" placeholder="Search mice, keyboards, audio..." class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant pl-10 pr-4 py-2 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0">
+          </label>
+
+          <button id="openCartBtn" type="button" aria-label="Open shopping cart" class="relative inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+            <span class="hidden sm:inline font-label text-label-lg" data-design-text-token="label-lg">Cart</span>
+            <span id="cartCountBadge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-dark-primary-container text-dark-on-primary-container font-mono tabular-nums">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">2</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="bg-dark-surface border-b border-dark-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin py-gutter-xl lg:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant">
+              <span class="w-2 h-2 rounded-full bg-dark-primary-container" aria-hidden="true"></span>
+              <span class="font-mono text-mono-sm text-dark-secondary" data-design-text-token="mono-sm">2026 HARDWARE COLLECTION</span>
+            </div>
+
+            <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+              Precision Gear Built For Every Desk.
+            </h1>
+
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Shop ultra-light wireless mice, custom CNC mechanical keyboards, flagship phones, studio speakers, and spatial headphones engineered for speed and clarity.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#catalog" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Shop All Gear</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#builder" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg hover:border-dark-secondary hover:text-dark-secondary transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Launch Gear Builder</span>
+              </a>
+            </div>
+
+            <!-- Key Telemetry Strip -->
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <div>
+                <p class="font-mono text-title-lg text-dark-on-surface tabular-nums" data-design-text-token="title-lg">8,000 Hz</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Wireless Polling</p>
+              </div>
+              <div>
+                <p class="font-mono text-title-lg text-dark-on-surface tabular-nums" data-design-text-token="title-lg">CNC 6063</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Anodized Chassis</p>
+              </div>
+              <div>
+                <p class="font-mono text-title-lg text-dark-on-surface tabular-nums" data-design-text-token="title-lg">48-Hr</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Dispatch Window</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="relative rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtysLCC-DeB38i0cqgW88WfLHej0-JD0K_lDm0bnphwu7D4LKtQJFHdqD97c22e18_pJj2tobTYJyMebaY1uHzAO4u3p8RQhJ_iyj7P0lh6fZqVxr_VtV1eFzZyaN-7WoCA4xWB_Ry3PV5x8sWWq7knJVHAvrJQUvcyEteuaV_EXnO4lLbAxOmLC3WyZ30sxQt9OG2-ZGzACF_a6JweBCUNAK35y5XEx8SKkr4Ysuf7-0lpmJo41I_-3ItsQc" alt="NOVAFORM desk setup featuring custom mechanical keyboard, wireless mouse, smartphone, headphones, and studio speaker" class="w-full h-72 sm:h-96 lg:h-[440px] object-cover">
+              <div class="p-gutter-md bg-dark-surface-container-low border-t border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+                <div>
+                  <p class="font-mono text-mono-sm text-dark-secondary" data-design-text-token="mono-sm">FEATURED SETUP BUNDLE</p>
+                  <p class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">KF-80 Keyboard + Apex G502 Mouse</p>
+                </div>
+                <button type="button" onclick="addProductById(&#39;kb-kf80&#39;)" class="inline-flex items-center gap-1.5 px-gutter-md py-2 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                  <span class="font-mono tabular-nums" data-design-text-token="label-lg">Add $249.00</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category Strip -->
+      <section aria-label="Browse by category" class="bg-dark-surface-container-low border-b border-dark-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin py-gutter-lg">
+          <div id="categoryBar" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md">
+            <button type="button" data-category="all" class="category-btn flex flex-col items-center justify-center gap-gutter-sm p-gutter-md rounded-md border border-dark-primary bg-dark-surface-container-high text-dark-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">apps</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">All Gear</span>
+            </button>
+            <button type="button" data-category="mice" class="category-btn flex flex-col items-center justify-center gap-gutter-sm p-gutter-md rounded-md border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface-variant hover:border-dark-primary hover:text-dark-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">mouse</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Mice</span>
+            </button>
+            <button type="button" data-category="keyboards" class="category-btn flex flex-col items-center justify-center gap-gutter-sm p-gutter-md rounded-md border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface-variant hover:border-dark-primary hover:text-dark-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">keyboard</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Keyboards</span>
+            </button>
+            <button type="button" data-category="phones" class="category-btn flex flex-col items-center justify-center gap-gutter-sm p-gutter-md rounded-md border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface-variant hover:border-dark-primary hover:text-dark-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">smartphone</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Phones</span>
+            </button>
+            <button type="button" data-category="speakers" class="category-btn flex flex-col items-center justify-center gap-gutter-sm p-gutter-md rounded-md border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface-variant hover:border-dark-primary hover:text-dark-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">speaker</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Speakers</span>
+            </button>
+            <button type="button" data-category="headphones" class="category-btn flex flex-col items-center justify-center gap-gutter-sm p-gutter-md rounded-md border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface-variant hover:border-dark-primary hover:text-dark-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">headphones</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Headphones</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Sellers & Product Catalog -->
+      <section id="catalog" class="bg-dark-background py-gutter-xl lg:py-section">
+        <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <p class="font-mono text-mono-sm text-dark-secondary mb-1" data-design-text-token="mono-sm">CURATED HARDWARE</p>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Our Best Sellers</h2>
+            </div>
+            <p id="catalogCount" class="font-mono text-mono-md text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-md">Showing 8 of 8 products</p>
+          </div>
+
+          <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Populated by JavaScript from product catalog -->
+          </div>
+
+          <div id="emptyState" class="hidden rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-xl text-center">
+            <span class="material-symbols-outlined text-display-lg text-dark-outline mb-gutter-sm" aria-hidden="true">search_off</span>
+            <h3 class="font-title text-title-lg text-dark-on-surface mb-1" data-design-text-token="title-lg">No matching hardware found</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant mb-gutter-md" data-design-text-token="body-md">Try clearing your search term or switching back to All Gear.</p>
+            <button id="resetFiltersBtn" type="button" class="inline-flex items-center gap-2 px-gutter-lg py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg">
+              <span data-design-text-token="label-lg">Reset Filters</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Custom Gear Builder (KEYFORM-inspired high-contrast studio band) -->
+      <section id="builder" class="bg-light-surface text-light-on-surface py-gutter-xl lg:py-section border-y border-dark-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <p class="font-mono text-mono-sm text-light-primary mb-1" data-design-text-token="mono-sm">INTERACTIVE ATELIER</p>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Custom Gear Builder</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Configure your keyboard chassis, acoustic switches, and colorway in real time before adding to cart.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- Visual Preview -->
+            <div class="lg:col-span-7 rounded-md bg-light-surface-container border border-light-outline-variant p-gutter-lg">
+              <div class="flex items-center justify-between gap-gutter-md mb-gutter-md">
+                <span id="builderTag" class="px-2.5 py-1 rounded-sm bg-light-primary-container text-light-on-primary-container font-mono text-mono-sm" data-design-text-token="mono-sm">KF-80 CUSTOM</span>
+                <span id="builderSpecSummary" class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">75% CNC • Linear • Obsidian</span>
+              </div>
+              <div class="rounded overflow-hidden bg-light-surface-container-low border border-light-outline-variant">
+                <img id="builderPreviewImg" src="https://lh3.googleusercontent.com/aida/ALJJyrDItYqCMfkOy6qFoHpUnj071qauJ3OfxDoJkyEuDex3U2wDCo1JvXYZtedBS2tnOYf8MTREQbVmyryJrD6LEUcLQE7ByMJR92PsvQFLwUrHL1Ljp3GWadV-a5ZkfizFDul6sMoPE83v0_qp2W2TFU3ng811u3CnyXhKtn8SA1xqs7xdPuACzS3I1I9710dc7BCOEFRkjHudiHsyzKSdVnVHiWXjdZ4XTkOAgaKVcwjkjLbZzXJ8CDQkcDHPI34" alt="Custom hardware configurator preview" class="w-full h-64 sm:h-80 object-cover">
+              </div>
+
+              <!-- Switch / Profile Comparison Strip -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md mt-gutter-lg">
+                <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md">
+                  <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Linear 45g</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Smooth travel, quiet desk acoustics.</p>
+                </div>
+                <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md">
+                  <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tactile 55g</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Crisp bump with balanced feedback.</p>
+                </div>
+                <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md">
+                  <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Clicky 60g</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sharp actuation and audible snap.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Configuration Controls -->
+            <div class="lg:col-span-5 rounded-md bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+              <div>
+                <p class="font-label text-label-sm text-light-on-surface-variant mb-gutter-sm" data-design-text-token="label-sm">01 / Select Base Device</p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                  <button type="button" data-builder-base="KF-80 Keyboard" data-base-price="249" data-base-img="../../images/builder_keyboard_top.jpg" class="builder-base-btn px-3 py-2.5 rounded border border-light-primary bg-light-primary-container text-light-on-primary-container font-label text-label-lg text-left">
+                    <span class="block" data-design-text-token="label-lg">KF-80</span>
+                    <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">$249</span>
+                  </button>
+                  <button type="button" data-builder-base="Apex G502 Mouse" data-base-price="119" data-base-img="../../images/prod_mouse.jpg" class="builder-base-btn px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-lg text-left hover:border-light-primary">
+                    <span class="block" data-design-text-token="label-lg">Apex Mouse</span>
+                    <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">$119</span>
+                  </button>
+                  <button type="button" data-builder-base="Studio One ANC" data-base-price="279" data-base-img="../../images/prod_headphones.jpg" class="builder-base-btn px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-lg text-left hover:border-light-primary">
+                    <span class="block" data-design-text-token="label-lg">Studio ANC</span>
+                    <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">$279</span>
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <p class="font-label text-label-sm text-light-on-surface-variant mb-gutter-sm" data-design-text-token="label-sm">02 / Acoustic &amp; Feel Profile</p>
+                <div class="grid grid-cols-3 gap-gutter-sm">
+                  <button type="button" data-builder-switch="Linear" data-switch-price="0" class="builder-switch-btn px-3 py-2 rounded border border-light-primary bg-light-primary-container text-light-on-primary-container font-label text-label-lg">Linear</button>
+                  <button type="button" data-builder-switch="Tactile" data-switch-price="15" class="builder-switch-btn px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-lg hover:border-light-primary">Tactile +$15</button>
+                  <button type="button" data-builder-switch="Clicky" data-switch-price="15" class="builder-switch-btn px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-lg hover:border-light-primary">Clicky +$15</button>
+                </div>
+              </div>
+
+              <div>
+                <p class="font-label text-label-sm text-light-on-surface-variant mb-gutter-sm" data-design-text-token="label-sm">03 / Anodized Finish</p>
+                <div class="grid grid-cols-3 gap-gutter-sm">
+                  <button type="button" data-builder-finish="Obsidian" data-finish-price="0" class="builder-finish-btn px-3 py-2 rounded border border-light-primary bg-light-primary-container text-light-on-primary-container font-label text-label-lg">Obsidian</button>
+                  <button type="button" data-builder-finish="Titanium" data-finish-price="20" class="builder-finish-btn px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-lg hover:border-light-primary">Titanium +$20</button>
+                  <button type="button" data-builder-finish="Signal Orange" data-finish-price="30" class="builder-finish-btn px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-lg hover:border-light-primary">Orange +$30</button>
+                </div>
+              </div>
+
+              <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+                <div>
+                  <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Configured Total</p>
+                  <p id="builderTotal" class="font-mono text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">$249.00</p>
+                </div>
+                <button id="addBuildBtn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">build</span>
+                  <span data-design-text-token="label-lg">Add Build to Cart</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service Pillars (Techgear-inspired) -->
+      <section id="guarantees" class="bg-dark-surface py-gutter-xl lg:py-section border-b border-dark-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin">
+          <div class="mb-gutter-xl">
+            <p class="font-mono text-mono-sm text-dark-secondary mb-1" data-design-text-token="mono-sm">WHY NOVAFORM</p>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Engineered Beyond Hardware</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-dark-surface-container-high border border-dark-outline-variant p-gutter-lg flex items-start gap-gutter-md">
+              <div class="w-12 h-12 shrink-0 rounded bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified_user</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-dark-on-surface mb-1" data-design-text-token="title-lg">Lifetime Guarantee</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Every mouse switch, keyboard PCB, and aluminum chassis is covered against manufacturing defects with rapid replacement.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-dark-surface-container-high border border-dark-outline-variant p-gutter-lg flex items-start gap-gutter-md">
+              <div class="w-12 h-12 shrink-0 rounded bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">sell</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-dark-on-surface mb-1" data-design-text-token="title-lg">Transparent Pricing</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Direct-from-atelier hardware pricing with automatic bundle savings when you pair peripherals and audio.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-dark-surface-container-high border border-dark-outline-variant p-gutter-lg flex items-start gap-gutter-md">
+              <div class="w-12 h-12 shrink-0 rounded bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">system_update</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-dark-on-surface mb-1" data-design-text-token="title-lg">Free Firmware Updates</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Web-based QMK/VIA key remapping, DPI tuning, and spatial EQ profiles without heavy background bloatware.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-dark-surface-container-high border border-dark-outline-variant p-gutter-lg flex items-start gap-gutter-md">
+              <div class="w-12 h-12 shrink-0 rounded bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">support_agent</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-dark-on-surface mb-1" data-design-text-token="title-lg">24/7 Engineer Support</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Talk directly to hardware specialists for switch recommendations, acoustic modding, or order tracking.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Direct Support & Contact (Techgear-inspired) -->
+      <section id="support" class="bg-dark-background py-gutter-xl lg:py-section">
+        <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <p class="font-mono text-mono-sm text-dark-secondary" data-design-text-token="mono-sm">DIRECT CHANNELS</p>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Need Setup Advice?</h2>
+            <p class="font-body text-body-lg text-dark-on-surface-variant" data-design-text-token="body-lg">
+              Ask our hardware team about switch compatibility, phone trade-ins, or studio speaker placement.
+            </p>
+            <div class="flex flex-col gap-gutter-sm pt-gutter-sm font-mono text-mono-md text-dark-on-surface">
+              <span class="inline-flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">call</span>
+                <span>+1 (800) 555-0194</span>
+              </span>
+              <span class="inline-flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">mail</span>
+                <span>support@novaform.tech</span>
+              </span>
+            </div>
+          </div>
+
+          <form id="contactForm" class="lg:col-span-7 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Your Name</span>
+              <input type="text" required placeholder="Alex Mercer" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0">
+            </label>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Email Address</span>
+              <input type="email" required placeholder="alex@studio.io" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0">
+            </label>
+            <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Message</span>
+              <textarea rows="3" required placeholder="Tell us what gear you are pairing together..." class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0"></textarea>
+            </label>
+            <div class="sm:col-span-2 flex items-center justify-between gap-gutter-md">
+              <span id="contactStatus" class="font-body text-body-md text-success hidden">Message sent. An engineer will reply within 2 hours.</span>
+              <button type="submit" class="ml-auto inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span data-design-text-token="label-lg">Send Message</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-surface-container-lowest border-t border-dark-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin py-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div>
+          <span class="font-headline text-title-lg text-dark-on-surface block mb-gutter-sm">NOVAFORM</span>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+            Precision mice, mechanical keyboards, smartphones, speakers, and headphones for modern workspaces.
+          </p>
+        </div>
+        <div>
+          <h3 class="font-label text-label-lg text-dark-on-surface mb-gutter-sm" data-design-text-token="label-lg">Shop Categories</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+            <li><a href="#catalog" class="hover:text-dark-on-surface">Wireless Mice</a></li>
+            <li><a href="#catalog" class="hover:text-dark-on-surface">Mechanical Keyboards</a></li>
+            <li><a href="#catalog" class="hover:text-dark-on-surface">Flagship Phones</a></li>
+            <li><a href="#catalog" class="hover:text-dark-on-surface">Speakers &amp; Headphones</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-label text-label-lg text-dark-on-surface mb-gutter-sm" data-design-text-token="label-lg">Support</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+            <li><a href="#guarantees" class="hover:text-dark-on-surface">Lifetime Warranty</a></li>
+            <li><a href="#builder" class="hover:text-dark-on-surface">Custom Build Guide</a></li>
+            <li><a href="#support" class="hover:text-dark-on-surface">Firmware Downloads</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-label text-label-lg text-dark-on-surface mb-gutter-sm" data-design-text-token="label-lg">Stay in the Loop</h3>
+          <form onsubmit="event.preventDefault(); showToast(&#39;Subscribed to NOVAFORM releases.&#39;);" class="flex gap-gutter-sm">
+            <input type="email" required placeholder="Enter your email" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-3 py-2 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0">
+            <button type="submit" aria-label="Subscribe" class="px-3 py-2 rounded bg-dark-primary-container text-dark-on-primary-container font-label">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="border-t border-dark-outline-variant py-gutter-md pb-24 px-gutter-md lg:px-page-margin max-w-[1360px] mx-auto flex flex-wrap items-center justify-between gap-gutter-sm text-label-sm text-dark-on-surface-variant">
+        <span>© 2026 NOVAFORM Hardware Inc. All rights reserved.</span>
+        <span>Privacy · Terms · Cookies</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Slide-out Shopping Cart Drawer -->
+  <aside id="cartDrawer" aria-label="Shopping Cart" class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-dark-surface-container border-l border-dark-outline-variant transform translate-x-full transition-transform duration-surface-enter ease-surface-enter flex flex-col">
+    <div class="p-gutter-lg border-b border-dark-outline-variant flex items-center justify-between">
+      <h2 class="font-headline text-headline-md text-dark-on-surface">Your Cart</h2>
+      <button id="closeCartBtn" type="button" aria-label="Close cart" class="w-9 h-9 rounded bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-dark-on-surface hover:border-dark-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <div id="cartItems" class="flex-1 overflow-y-auto p-gutter-lg flex flex-col gap-gutter-md">
+      <!-- Rendered by JavaScript -->
+    </div>
+    <div class="p-gutter-lg border-t border-dark-outline-variant bg-dark-surface-container-low flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <span class="font-body text-body-md text-dark-on-surface-variant">Subtotal</span>
+        <span id="cartSubtotal" class="font-mono text-title-lg text-dark-on-surface tabular-nums">$0.00</span>
+      </div>
+      <button id="checkoutBtn" type="button" class="w-full py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+        Proceed to Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" class="fixed bottom-6 right-6 z-50 hidden items-center gap-gutter-sm px-gutter-md py-3 rounded bg-dark-surface-container-highest border border-dark-primary text-dark-on-surface font-body text-body-md">
+    <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="toastMsg">Added to cart</span>
+  </div>
+
+  <script data-stitch-original-script="21798524e2d67eca===../../images/prod_mouse.jpg|||b3fc15d6fc6b248f===../../images/prod_keyboard.jpg|||ad786ea60528676c===../../images/prod_phone.jpg|||b2cf68eb39ab6bb2===../../images/prod_speaker.jpg|||d458d9aaf1e4dc76===../../images/prod_headphones.jpg|||21798524e2d67eca===../../images/prod_mouse.jpg|||b3fc15d6fc6b248f===../../images/prod_keyboard.jpg|||d458d9aaf1e4dc76===../../images/prod_headphones.jpg|||21798524e2d67eca===../../images/prod_mouse.jpg|||b3fc15d6fc6b248f===../../images/prod_keyboard.jpg|||7b6fbbe8713d1289===../../images/builder_keyboard_top.jpg">
+    const PRODUCTS = [
+      { id: 'mouse-g502', name: 'Apex G502 Wireless Mouse', category: 'mice', spec: '30K optical sensor • 58g', price: 99.00, oldPrice: 129.00, rating: '4.9', badge: 'Hot Deal', img: 'https://lh3.googleusercontent.com/aida/ALJJyrC7XX5-rzJTPnxH54GNpWrpju8Ho48IbnqFwfScvllw1CcZiyp0aSHxTcvFQvIOSjZwICGTgBxF3PVlBtr4SHdFBbWrk9udVkSyzDjkDTX4m-XAAqplsg7-ZWOw3TeQ9GQ3hOC31j-g9wLTz9IgtX2kwswd9kGQqKxeX_S9rdUkLxSrTj6l9x0VkZJkAZfL1UqK1cTLZitkrhdWlWaoifTYVbj2MLSYr6mZl4JZOsQaOqU' },
+      { id: 'kb-kf80', name: 'KF-80 CNC Mechanical Keyboard', category: 'keyboards', spec: '75% gasket mount • Hot-swap', price: 249.00, oldPrice: null, rating: '4.9', badge: 'Best Seller', img: 'https://lh3.googleusercontent.com/aida/ALJJyrD2yLKqjga86AyQEnPDKYyLAN7miEDoZrHNJFDQpigM-0c46mtP61m94Wc88nedmKkPWrxAn5pHFjLBsyj-i2Ffx1_6eMyrN_md6wikO-a0eiGxSfQZsE2z33mafSvzXcKbBZ01cAAXGuf7ZL_GZGIDdTz2Zo_I5PuP9XvoEQpHtYeNOrFnbTgRo9-zdcxd6Ty8fAvSTo5YzUyTBXHCNnjmLBtH91k5GXtx86rcry5Yx5RJ7R0' },
+      { id: 'phone-nova16', name: 'NovaPhone 16 Titanium', category: 'phones', spec: '6.7" 120Hz OLED • 512GB', price: 899.00, oldPrice: 999.00, rating: '4.8', badge: 'Save $100', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAkHHJEChR949cqCRuI-Y56CZvD8uSBdk7BCM9B_01vcUeratQxkwSPQAubxJiH3MLJBumg9WHaDQl8Cvm36BWbHgDqB3evBZofpSgc9cbS3_sEe4RcNHOFozEhX3fVFVdnpHuzCjesnI373GYtwK94nms3_cm8TRDg8a9XNGhgzYi99712k37xqMd1iIK0RR1zgTW8JvTeadJDDhTeAX8i9JElsNVGuXE1m6VCc-1w39O6' },
+      { id: 'spk-studio2', name: 'Studio Monitor Pair S2', category: 'speakers', spec: '120W bi-amp • USB-C DAC', price: 329.00, oldPrice: null, rating: '4.8', badge: 'New', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBQd7gJwiDBBSE9TPW-2Zagyd0VAP_BVzngEp2xVd-e_Un2qckeJ0TCLdK_N9036XhkXowxf2kuD2_Cof4H8cz3kJTyNrspKqXMGsAUu7z1ORg2DaGvXFr00f9PcP88CwSNPv6zvrzdGchgn-L_jM7qRsIxEr7J9icb-JpOpLK-Kf_SMbw-HIy5SLrSux-ChtP0mq_jhXa7oBiMdsWPUhkbwSrmEe1kzs15cn-5aIfMNDmxutU' },
+      { id: 'hp-anc1', name: 'Studio One ANC Headphones', category: 'headphones', spec: 'Spatial audio • 45h battery', price: 279.00, oldPrice: 319.00, rating: '4.9', badge: 'Best Seller', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBRIiJ9VdJDLwqFUFafdddmCXQaOzSEUTxGI-nVaIDMb7ScXerIfO9GriFD3soSaMkpguUW-7JxVqG0iiKQZUaw52lvGA1q9d3-fBqoaA6QeBFpumm7Ho8cSMr5Pu6VQ7x9fJRrpE0KSXvl3OJfijJCtlFjbhcopxmx9OgjpXytm-lKwngQzcW-_sf5KHf_Uzy7PwN-PNPUIsLlX1wzcxJybThrg_e4Akzvm6Qw_FFK56I_k4hgQzEW' },
+      { id: 'mouse-aero', name: 'AeroLite 8K Pro Mouse', category: 'mice', spec: '8,000 Hz polling • Magnesium', price: 139.00, oldPrice: null, rating: '4.7', badge: 'Pro Pick', img: 'https://lh3.googleusercontent.com/aida/ALJJyrC7XX5-rzJTPnxH54GNpWrpju8Ho48IbnqFwfScvllw1CcZiyp0aSHxTcvFQvIOSjZwICGTgBxF3PVlBtr4SHdFBbWrk9udVkSyzDjkDTX4m-XAAqplsg7-ZWOw3TeQ9GQ3hOC31j-g9wLTz9IgtX2kwswd9kGQqKxeX_S9rdUkLxSrTj6l9x0VkZJkAZfL1UqK1cTLZitkrhdWlWaoifTYVbj2MLSYr6mZl4JZOsQaOqU' },
+      { id: 'kb-tact65', name: 'Form65 Compact Keyboard', category: 'keyboards', spec: '65% layout • PBT double-shot', price: 189.00, oldPrice: 219.00, rating: '4.8', badge: 'Save 15%', img: 'https://lh3.googleusercontent.com/aida/ALJJyrD2yLKqjga86AyQEnPDKYyLAN7miEDoZrHNJFDQpigM-0c46mtP61m94Wc88nedmKkPWrxAn5pHFjLBsyj-i2Ffx1_6eMyrN_md6wikO-a0eiGxSfQZsE2z33mafSvzXcKbBZ01cAAXGuf7ZL_GZGIDdTz2Zo_I5PuP9XvoEQpHtYeNOrFnbTgRo9-zdcxd6Ty8fAvSTo5YzUyTBXHCNnjmLBtH91k5GXtx86rcry5Yx5RJ7R0' },
+      { id: 'hp-pulse', name: 'Pulse Open-Back Reference', category: 'headphones', spec: 'Planar magnetic • 32 Ohm', price: 349.00, oldPrice: null, rating: '4.9', badge: 'Audiophile', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBRIiJ9VdJDLwqFUFafdddmCXQaOzSEUTxGI-nVaIDMb7ScXerIfO9GriFD3soSaMkpguUW-7JxVqG0iiKQZUaw52lvGA1q9d3-fBqoaA6QeBFpumm7Ho8cSMr5Pu6VQ7x9fJRrpE0KSXvl3OJfijJCtlFjbhcopxmx9OgjpXytm-lKwngQzcW-_sf5KHf_Uzy7PwN-PNPUIsLlX1wzcxJybThrg_e4Akzvm6Qw_FFK56I_k4hgQzEW' }
+    ];
+
+    let activeCategory = 'all';
+    let searchQuery = '';
+    let cart = [
+      { id: 'mouse-g502', name: 'Apex G502 Wireless Mouse', price: 99.00, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC7XX5-rzJTPnxH54GNpWrpju8Ho48IbnqFwfScvllw1CcZiyp0aSHxTcvFQvIOSjZwICGTgBxF3PVlBtr4SHdFBbWrk9udVkSyzDjkDTX4m-XAAqplsg7-ZWOw3TeQ9GQ3hOC31j-g9wLTz9IgtX2kwswd9kGQqKxeX_S9rdUkLxSrTj6l9x0VkZJkAZfL1UqK1cTLZitkrhdWlWaoifTYVbj2MLSYr6mZl4JZOsQaOqU' },
+      { id: 'kb-kf80', name: 'KF-80 CNC Mechanical Keyboard', price: 249.00, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD2yLKqjga86AyQEnPDKYyLAN7miEDoZrHNJFDQpigM-0c46mtP61m94Wc88nedmKkPWrxAn5pHFjLBsyj-i2Ffx1_6eMyrN_md6wikO-a0eiGxSfQZsE2z33mafSvzXcKbBZ01cAAXGuf7ZL_GZGIDdTz2Zo_I5PuP9XvoEQpHtYeNOrFnbTgRo9-zdcxd6Ty8fAvSTo5YzUyTBXHCNnjmLBtH91k5GXtx86rcry5Yx5RJ7R0' }
+    ];
+
+    const productGrid = document.getElementById('productGrid');
+    const emptyState = document.getElementById('emptyState');
+    const catalogCount = document.getElementById('catalogCount');
+    const searchInput = document.getElementById('searchInput');
+
+    function renderProducts() {
+      const filtered = PRODUCTS.filter(p => {
+        const matchCat = activeCategory === 'all' || p.category === activeCategory;
+        const matchQuery = p.name.toLowerCase().includes(searchQuery) || p.spec.toLowerCase().includes(searchQuery) || p.category.toLowerCase().includes(searchQuery);
+        return matchCat && matchQuery;
+      });
+
+      catalogCount.textContent = `Showing ${filtered.length} of ${PRODUCTS.length} products`;
+
+      if (filtered.length === 0) {
+        productGrid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+      emptyState.classList.add('hidden');
+
+      productGrid.innerHTML = filtered.map(p => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md hover:border-dark-primary transition-colors duration-state-change">
+          <header class="flex items-center justify-between gap-gutter-sm mb-gutter-sm">
+            <span class="px-2 py-0.5 rounded-sm bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm">${p.badge}</span>
+            <span class="font-mono text-mono-sm text-dark-secondary tabular-nums">${p.rating} ★</span>
+          </header>
+          <div class="w-full h-44 rounded bg-dark-surface-container-low mb-gutter-md overflow-hidden">
+            <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover">
+          </div>
+          <div class="mb-gutter-md flex-1">
+            <h3 class="font-title text-title-md text-dark-on-surface mb-1">${p.name}</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">${p.spec}</p>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+            <div class="flex items-baseline gap-2">
+              <span class="font-mono text-mono-md text-dark-on-surface tabular-nums">$${p.price.toFixed(2)}</span>
+              ${p.oldPrice ? `<span class="font-mono text-mono-sm text-dark-outline line-through tabular-nums">$${p.oldPrice.toFixed(0)}</span>` : ''}
+            </div>
+            <button type="button" onclick="addProductById('${p.id}')" class="inline-flex items-center gap-1.5 px-3 py-2 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span>Add</span>
+            </button>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    function addProductById(id) {
+      const prod = PRODUCTS.find(p => p.id === id);
+      if (!prod) return;
+      addToCart({ id: prod.id, name: prod.name, price: prod.price, img: prod.img });
+    }
+
+    function addToCart(item) {
+      const existing = cart.find(c => c.id === item.id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...item, qty: 1 });
+      }
+      renderCart();
+      showToast(`${item.name} added to cart`);
+    }
+
+    function updateCartQty(id, delta) {
+      const item = cart.find(c => c.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(c => c.id !== id);
+      }
+      renderCart();
+    }
+
+    function renderCart() {
+      const count = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      document.getElementById('cartCountBadge').textContent = count;
+      document.getElementById('cartSubtotal').textContent = `$${subtotal.toFixed(2)}`;
+
+      const cartItemsEl = document.getElementById('cartItems');
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = `<p class="font-body text-body-md text-dark-on-surface-variant text-center py-8">Your cart is empty. Add gear from the catalog or builder.</p>`;
+        return;
+      }
+      cartItemsEl.innerHTML = cart.map(item => `
+        <div class="flex items-center gap-gutter-md p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant">
+          <img src="${item.img}" alt="${item.name}" class="w-16 h-16 rounded object-cover shrink-0">
+          <div class="flex-1 min-w-0">
+            <p class="font-title text-title-md text-dark-on-surface truncate">${item.name}</p>
+            <p class="font-mono text-mono-sm text-dark-secondary tabular-nums">$${item.price.toFixed(2)}</p>
+          </div>
+          <div class="flex items-center gap-1">
+            <button type="button" onclick="updateCartQty('${item.id}', -1)" aria-label="Decrease quantity" class="w-7 h-7 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">-</button>
+            <span class="w-6 text-center font-mono text-mono-sm tabular-nums">${item.qty}</span>
+            <button type="button" onclick="updateCartQty('${item.id}', 1)" aria-label="Increase quantity" class="w-7 h-7 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Category filter listeners
+    document.querySelectorAll('.category-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.category;
+        document.querySelectorAll('.category-btn').forEach(b => {
+          const isActive = b.dataset.category === activeCategory;
+          b.classList.toggle('border-dark-primary', isActive);
+          b.classList.toggle('bg-dark-surface-container-high', isActive);
+          b.classList.toggle('text-dark-on-surface', isActive);
+          b.classList.toggle('border-dark-outline-variant', !isActive);
+          b.classList.toggle('bg-dark-surface-container', !isActive);
+          b.classList.toggle('text-dark-on-surface-variant', !isActive);
+        });
+        renderProducts();
+      });
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value.trim().toLowerCase();
+      renderProducts();
+    });
+
+    document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+      activeCategory = 'all';
+      searchQuery = '';
+      searchInput.value = '';
+      document.querySelector('.category-btn[data-category="all"]').click();
+    });
+
+    // Interactive Gear Builder
+    let builderState = { base: 'KF-80 Keyboard', basePrice: 249, switchType: 'Linear', switchPrice: 0, finish: 'Obsidian', finishPrice: 0, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDItYqCMfkOy6qFoHpUnj071qauJ3OfxDoJkyEuDex3U2wDCo1JvXYZtedBS2tnOYf8MTREQbVmyryJrD6LEUcLQE7ByMJR92PsvQFLwUrHL1Ljp3GWadV-a5ZkfizFDul6sMoPE83v0_qp2W2TFU3ng811u3CnyXhKtn8SA1xqs7xdPuACzS3I1I9710dc7BCOEFRkjHudiHsyzKSdVnVHiWXjdZ4XTkOAgaKVcwjkjLbZzXJ8CDQkcDHPI34' };
+
+    function updateBuilderUI() {
+      const total = builderState.basePrice + builderState.switchPrice + builderState.finishPrice;
+      document.getElementById('builderTotal').textContent = `$${total.toFixed(2)}`;
+      document.getElementById('builderTag').textContent = `${builderState.base.toUpperCase()}`;
+      document.getElementById('builderSpecSummary').textContent = `${builderState.switchType} • ${builderState.finish}`;
+      document.getElementById('builderPreviewImg').src = builderState.img;
+    }
+
+    function setActiveGroup(selector, activeEl) {
+      document.querySelectorAll(selector).forEach(el => {
+        const active = el === activeEl;
+        el.classList.toggle('border-light-primary', active);
+        el.classList.toggle('bg-light-primary-container', active);
+        el.classList.toggle('text-light-on-primary-container', active);
+        el.classList.toggle('border-light-outline-variant', !active);
+        el.classList.toggle('bg-light-surface', !active);
+        el.classList.toggle('text-light-on-surface', !active);
+      });
+    }
+
+    document.querySelectorAll('.builder-base-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        builderState.base = btn.dataset.builderBase;
+        builderState.basePrice = Number(btn.dataset.basePrice);
+        builderState.img = btn.dataset.baseImg;
+        setActiveGroup('.builder-base-btn', btn);
+        updateBuilderUI();
+      });
+    });
+
+    document.querySelectorAll('.builder-switch-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        builderState.switchType = btn.dataset.builderSwitch;
+        builderState.switchPrice = Number(btn.dataset.switchPrice);
+        setActiveGroup('.builder-switch-btn', btn);
+        updateBuilderUI();
+      });
+    });
+
+    document.querySelectorAll('.builder-finish-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        builderState.finish = btn.dataset.builderFinish;
+        builderState.finishPrice = Number(btn.dataset.finishPrice);
+        setActiveGroup('.builder-finish-btn', btn);
+        updateBuilderUI();
+      });
+    });
+
+    document.getElementById('addBuildBtn').addEventListener('click', () => {
+      const total = builderState.basePrice + builderState.switchPrice + builderState.finishPrice;
+      const customId = `custom-${builderState.base}-${builderState.switchType}-${builderState.finish}`.toLowerCase().replace(/\s+/g, '-');
+      addToCart({
+        id: customId,
+        name: `${builderState.base} (${builderState.switchType}, ${builderState.finish})`,
+        price: total,
+        img: builderState.img
+      });
+    });
+
+    // Cart Drawer & Toast
+    const cartDrawer = document.getElementById('cartDrawer');
+    document.getElementById('openCartBtn').addEventListener('click', () => cartDrawer.classList.remove('translate-x-full'));
+    document.getElementById('closeCartBtn').addEventListener('click', () => cartDrawer.classList.add('translate-x-full'));
+    document.getElementById('checkoutBtn').addEventListener('click', () => {
+      showToast('Order summary prepared for checkout.');
+      cartDrawer.classList.add('translate-x-full');
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('contactStatus').classList.remove('hidden');
+      e.target.reset();
+    });
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2600);
+    }
+
+    renderProducts();
+    renderCart();
+    updateBuilderUI();
+  </script>
+
+
+</body></html>

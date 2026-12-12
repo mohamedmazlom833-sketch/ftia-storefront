@@ -1,0 +1,320 @@
+/* FTIA Online Store — shared shell styles. Tailwind handles the utility layer. */
+
+:root {
+  --nf-orange: #ff6b1a;
+  --nf-orange-text: #ffb596;
+  --nf-cyan: #00a2e6;
+  --nf-cyan-text: #89ceff;
+  --nf-surface: #111318;
+  --nf-line: #45474c;
+  --nf-mono: "Spline Sans Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  font-family: "Instrument Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #ff6b1a;
+  color: #260a00;
+}
+
+/* Scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #45474c #111318;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: #0c0e13;
+}
+*::-webkit-scrollbar-thumb {
+  background: #45474c;
+  border-radius: 9999px;
+  border: 2px solid #0c0e13;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: #5a5d64;
+}
+
+/* Material Symbols sizing (keeps glyphs from inheriting odd line boxes) */
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  user-select: none;
+}
+
+/* Focus */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid #ff6b1a;
+  outline-offset: 2px;
+}
+
+/* Shared commerce components */
+.nf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: 0.25px;
+  transition: opacity 120ms ease-out, background-color 120ms ease-out,
+    border-color 120ms ease-out, color 120ms ease-out, transform 120ms ease-out;
+}
+.nf-btn:active {
+  transform: translateY(1px);
+}
+.nf-btn-primary {
+  background: #ff6b1a;
+  color: #260a00;
+}
+.nf-btn-primary:hover {
+  background: #ff7d38;
+}
+.nf-btn-secondary {
+  background: #282a2f;
+  color: #e2e2e9;
+  border: 1px solid #45474c;
+}
+.nf-btn-secondary:hover {
+  border-color: #89ceff;
+  color: #89ceff;
+}
+.nf-btn-light {
+  background: #ff6b1a;
+  color: #2a0c00;
+}
+.nf-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 4px;
+  padding: 3px 8px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+}
+
+/* Cart drawer */
+#nf-cart-drawer {
+  transform: translateX(100%);
+  transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+  will-change: transform;
+}
+#nf-cart-drawer.is-open {
+  transform: translateX(0);
+}
+#nf-cart-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+#nf-cart-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+body.nf-locked {
+  overflow: hidden;
+}
+
+/* Toast */
+#nf-toast {
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition: opacity 150ms ease-out, transform 150ms ease-out;
+}
+#nf-toast.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Product cards */
+.nf-product-card {
+  transition: border-color 160ms ease-out, transform 160ms ease-out,
+    box-shadow 160ms ease-out;
+}
+.nf-product-card:hover {
+  border-color: #ff6b1a;
+  transform: translateY(-3px);
+  box-shadow: 0 24px 48px -28px rgba(0, 0, 0, 0.9),
+    0 0 0 1px rgba(255, 107, 26, 0.12);
+}
+.nf-product-card img {
+  transition: transform 420ms cubic-bezier(0.2, 0, 0, 1);
+}
+.nf-product-card:hover img {
+  transform: scale(1.04);
+}
+.nf-img-spot {
+  background: radial-gradient(
+    55% 45% at 50% 38%,
+    rgba(255, 255, 255, 0.08),
+    transparent 72%
+  );
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.nf-product-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      50% 42% at 50% 42%,
+      rgba(255, 107, 26, 0.12),
+      transparent 72%
+    ),
+    radial-gradient(
+      62% 48% at 50% 100%,
+      rgba(0, 162, 230, 0.08),
+      transparent 72%
+    );
+  pointer-events: none;
+}
+.nf-thumb {
+  transition: border-color 120ms ease-out, opacity 120ms ease-out,
+    transform 120ms ease-out;
+}
+.nf-thumb:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+/* Configurator option states (light band) */
+.cfg-option {
+  border: 1px solid #d4c2ba;
+  background: #f9f9ff;
+  color: #1a1c21;
+  transition: border-color 120ms ease-out, background-color 120ms ease-out,
+    color 120ms ease-out;
+}
+.cfg-option:hover {
+  border-color: #a43e00;
+}
+.cfg-option.is-active {
+  border-color: #a43e00;
+  background: #ff6b1a;
+  color: #2a0c00;
+}
+
+/* Dark option states */
+.cfg-option-dark {
+  border: 1px solid #45474c;
+  background: #1a1c21;
+  color: #c6c6cd;
+  transition: border-color 120ms ease-out, background-color 120ms ease-out,
+    color 120ms ease-out;
+}
+.cfg-option-dark:hover {
+  border-color: #ff6b1a;
+  color: #e2e2e9;
+}
+.cfg-option-dark.is-active {
+  border-color: #ff6b1a;
+  background: #282a2f;
+  color: #e2e2e9;
+}
+
+/* Tabs */
+.nf-tab {
+  border-bottom: 2px solid transparent;
+  padding-bottom: 8px;
+  color: #c6c6cd;
+  transition: color 120ms ease-out, border-color 120ms ease-out;
+}
+.nf-tab:hover {
+  color: #e2e2e9;
+}
+.nf-tab.is-active {
+  color: #ffb596;
+  border-color: #ff6b1a;
+}
+
+/* Image frames: little studio grid behind transparent renders */
+.nf-img-frame {
+  background-color: #1a1c21;
+  background-image: linear-gradient(
+      to right,
+      rgba(69, 71, 76, 0.28) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(69, 71, 76, 0.28) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.nf-img-frame-light {
+  background-color: #f3f3fa;
+  background-image: linear-gradient(
+      to right,
+      rgba(142, 113, 101, 0.22) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(142, 113, 101, 0.22) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Styleguide swatches */
+.nf-swatch {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  min-height: 84px;
+}
+
+/* Social/misc link hover */
+.nf-link {
+  transition: color 120ms ease-out;
+}
+.nf-link:hover {
+  color: #e2e2e9;
+}
+
+/* Hide number input arrows */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Print: hide shell */
+@media print {
+  #nf-header,
+  #nf-footer,
+  #nf-overlays {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

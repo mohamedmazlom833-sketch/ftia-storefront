@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Logitech G502 X wired gaming mouse technical render">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E2025"/><stop offset="1" stop-color="#0C0E13"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#44474F"/><stop offset=".55" stop-color="#23262C"/><stop offset="1" stop-color="#14161B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00A2E6" stop-opacity=".28"/><stop offset="1" stop-color="#00A2E6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#45474C" stroke-opacity=".22" stroke-width="1"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#grid)"/>
+  <ellipse cx="400" cy="440" rx="300" ry="230" fill="url(#glow)"/>
+  <ellipse cx="400" cy="694" rx="220" ry="24" fill="#000" opacity=".55" filter="url(#blur)"/>
+  <path d="M400 138c-94 0-150 78-150 198 0 168 64 300 150 300s150-132 150-300c0-120-56-198-150-198Z" fill="url(#shell)" stroke="#5A5D64" stroke-width="2"/>
+  <path d="M400 138c-94 0-150 78-150 198h300c0-120-56-198-150-198Z" fill="#2C3037"/>
+  <line x1="400" y1="140" x2="400" y2="300" stroke="#0C0E13" stroke-width="4"/>
+  <rect x="384" y="202" width="32" height="94" rx="16" fill="#00A2E6"/>
+  <rect x="390" y="210" width="20" height="78" rx="10" fill="#89CEFF"/>
+  <path d="M254 292h-26c-14 0-24 10-24 24v86c0 14 10 24 24 24h26" fill="#3A3D44" stroke="#5A5D64" stroke-width="1.5"/>
+  <rect x="208" y="312" width="18" height="34" rx="7" fill="#121418"/>
+  <rect x="208" y="352" width="18" height="34" rx="7" fill="#121418"/>
+  <rect x="546" y="312" width="18" height="34" rx="7" fill="#3A3D44"/>
+  <path d="M272 410c26 14 52 18 78 12" stroke="#00A2E6" stroke-width="3" stroke-opacity=".65" fill="none"/>
+  <path d="M400 528v126" stroke="#00A2E6" stroke-width="3" stroke-opacity=".7"/>
+  <circle cx="400" cy="596" r="3" fill="#89CEFF"/>
+  <text x="58" y="716" fill="#8F9097" font-family="monospace" font-size="18" letter-spacing="3">LOGITECH G502 X / HERO 25K</text>
+  <text x="58" y="744" fill="#00A2E6" font-family="monospace" font-size="14" letter-spacing="3">REAL-WORLD PICK · $79.99</text>
+  <text x="742" y="744" fill="#FF6B1A" font-family="monospace" font-size="14" letter-spacing="3" text-anchor="end">FTIA SELECTS</text>
+</svg>

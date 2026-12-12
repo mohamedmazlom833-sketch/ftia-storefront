@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="FTIA titanium smartphone technical render">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E2025"/><stop offset="1" stop-color="#0C0E13"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8F9097"/><stop offset=".5" stop-color="#3A3D44"/><stop offset="1" stop-color="#8F9097"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00A2E6" stop-opacity=".55"/><stop offset=".5" stop-color="#111318"/><stop offset="1" stop-color="#FF6B1A" stop-opacity=".55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00A2E6" stop-opacity=".3"/><stop offset="1" stop-color="#00A2E6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#45474C" stroke-opacity=".22" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#grid)"/>
+  <ellipse cx="400" cy="420" rx="260" ry="300" fill="url(#glow)"/>
+  <rect x="286" y="120" width="228" height="560" rx="34" fill="url(#frame)"/>
+  <rect x="298" y="132" width="204" height="536" rx="26" fill="#0C0E13"/>
+  <rect x="310" y="144" width="180" height="512" rx="20" fill="url(#screen)"/>
+  <rect x="318" y="160" width="92" height="92" rx="18" fill="#15171C" stroke="#45474C"/>
+  <circle cx="344" cy="186" r="12" fill="#0C0E13" stroke="#8F9097"/><circle cx="386" cy="186" r="12" fill="#0C0E13" stroke="#8F9097"/>
+  <circle cx="344" cy="226" r="12" fill="#0C0E13" stroke="#8F9097"/><circle cx="386" cy="226" r="12" fill="#FF6B1A"/>
+  <rect x="340" y="286" width="120" height="10" rx="5" fill="#E2E2E9" opacity=".85"/>
+  <rect x="340" y="310" width="86" height="8" rx="4" fill="#E2E2E9" opacity=".35"/>
+  <rect x="330" y="360" width="140" height="76" rx="10" fill="#111318" opacity=".7" stroke="#89CEFF" stroke-opacity=".5"/>
+  <path d="M336 424l34-38 24 22 30-42 40 58" fill="none" stroke="#89CEFF" stroke-width="3"/>
+  <rect x="330" y="470" width="64" height="64" rx="10" fill="#111318" opacity=".7" stroke="#45474C"/>
+  <rect x="406" y="470" width="64" height="64" rx="10" fill="#111318" opacity=".7" stroke="#45474C"/>
+  <rect x="330" y="558" width="140" height="42" rx="21" fill="#FF6B1A"/>
+  <text x="56" y="736" fill="#8F9097" font-family="monospace" font-size="18" letter-spacing="4">NOVAPHONE 16 / TITANIUM</text>
+  <text x="744" y="736" fill="#FF6B1A" font-family="monospace" font-size="18" letter-spacing="4" text-anchor="end">FTIA</text>
+</svg>

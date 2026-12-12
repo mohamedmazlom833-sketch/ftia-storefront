@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop FTIA precision hardware: wireless mice, CNC mechanical keyboards, flagship phones, studio speakers, and headphones.">
+  <meta name="theme-color" content="#111318">
+  <title>Shop Gear — FTIA Online Store</title>
+  <link rel="icon" type="image/png" sizes="128x128" href="assets/img/ftia-icon-128.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/ftia-icon-180.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="shop" class="bg-dark-background font-body text-dark-on-background antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+
+  <div id="nf-header"></div>
+
+  <main id="main" class="flex-1">
+
+    <!-- Shop header -->
+    <section class="border-b border-dark-outline-variant bg-dark-surface">
+      <div class="mx-auto max-w-page px-gutter-md py-gutter-xl lg:px-page-margin lg:py-section">
+        <nav aria-label="Breadcrumb" class="mb-gutter-md flex items-center gap-2 font-body text-body-md text-dark-on-surface-variant">
+          <a href="index.html" class="hover:text-dark-on-surface">Home</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-dark-on-surface">Shop Gear</span>
+        </nav>
+        <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+          <div class="max-w-2xl">
+            <p class="mb-1 font-mono text-mono-sm text-dark-secondary">THE 2026 CATALOG</p>
+            <h1 class="font-headline text-display-lg-mobile text-dark-on-surface lg:text-display-lg">Built For The Desk.</h1>
+            <p class="mt-gutter-md max-w-prose font-body text-body-lg text-dark-on-surface-variant">Nineteen instruments, each tuned for a specific job — including a curated shelf of real-world gear we actually recommend and a console shelf for PS5 setups. Filter by category, search by spec, and inspect every component before it ships.</p>
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-md rounded-md border border-dark-outline-variant bg-dark-surface-container p-gutter-md">
+            <div>
+              <p id="shopStatProducts" class="font-mono text-title-lg tabular-nums text-dark-on-surface">14</p>
+              <p class="font-body text-label-sm text-dark-on-surface-variant">Products</p>
+            </div>
+            <div>
+              <p class="font-mono text-title-lg tabular-nums text-dark-on-surface">4.8</p>
+              <p class="font-body text-label-sm text-dark-on-surface-variant">Avg. rating</p>
+            </div>
+            <div>
+              <p class="font-mono text-title-lg tabular-nums text-dark-on-surface">48h</p>
+              <p class="font-body text-label-sm text-dark-on-surface-variant">Dispatch</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="sticky top-[73px] z-30 border-b border-dark-outline-variant bg-dark-surface/95 backdrop-blur">
+      <div class="mx-auto max-w-page px-gutter-md py-gutter-md lg:px-page-margin">
+        <div class="flex flex-col gap-gutter-md lg:flex-row lg:items-center lg:justify-between">
+          <div id="shopCategories" class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Filter by category">
+            <button type="button" data-shop-category="all" class="cfg-option-dark is-active rounded px-3 py-2 font-label text-label-lg">All Gear</button>
+            <button type="button" data-shop-category="curated" class="cfg-option-dark inline-flex items-center gap-1.5 rounded px-3 py-2 font-label text-label-lg"><span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>Curated Picks</button>
+            <button type="button" data-shop-category="mice" class="cfg-option-dark rounded px-3 py-2 font-label text-label-lg">Mice</button>
+            <button type="button" data-shop-category="keyboards" class="cfg-option-dark rounded px-3 py-2 font-label text-label-lg">Keyboards</button>
+            <button type="button" data-shop-category="phones" class="cfg-option-dark rounded px-3 py-2 font-label text-label-lg">Phones</button>
+            <button type="button" data-shop-category="speakers" class="cfg-option-dark rounded px-3 py-2 font-label text-label-lg">Speakers</button>
+            <button type="button" data-shop-category="headphones" class="cfg-option-dark rounded px-3 py-2 font-label text-label-lg">Headphones</button>
+            <button type="button" data-shop-category="console" class="cfg-option-dark inline-flex items-center gap-1.5 rounded px-3 py-2 font-label text-label-lg"><span class="material-symbols-outlined text-title-md" aria-hidden="true">sports_esports</span>Console</button>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm sm:flex-row sm:items-center">
+            <label class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-title-md text-dark-outline" aria-hidden="true">search</span>
+              <span class="sr-only">Search the catalog</span>
+              <input id="shopSearch" type="search" placeholder="Search gear or specs..." class="w-full rounded border border-dark-outline-variant bg-dark-surface-container-low py-2 pl-10 pr-4 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0 sm:w-64">
+            </label>
+            <label class="flex items-center gap-2">
+              <span class="sr-only">Sort products</span>
+              <span class="material-symbols-outlined text-title-md text-dark-outline" aria-hidden="true">sort</span>
+              <select id="shopSort" class="rounded border border-dark-outline-variant bg-dark-surface-container-low py-2 pl-3 pr-8 text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-0">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="rating">Top rated</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section class="bg-dark-background py-gutter-xl lg:py-section">
+      <div class="mx-auto max-w-page px-gutter-md lg:px-page-margin">
+        <h2 class="sr-only">Product catalog</h2>
+        <div class="mb-gutter-lg flex flex-wrap items-center justify-between gap-gutter-sm">
+          <p id="shopCount" class="font-mono text-mono-md tabular-nums text-dark-on-surface-variant">Showing 8 of 8 products</p>
+          <button id="shopReset" type="button" class="hidden items-center gap-1 font-label text-label-lg text-dark-primary hover:underline">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">restart_alt</span>
+            Reset filters
+          </button>
+        </div>
+
+        <div id="shopGrid" class="grid grid-cols-1 items-stretch gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+
+        <div id="shopEmpty" class="hidden rounded-md border border-dark-outline-variant bg-dark-surface-container p-gutter-xl text-center">
+          <span class="material-symbols-outlined mb-gutter-sm text-display-lg text-dark-outline" aria-hidden="true">search_off</span>
+          <h2 class="mb-1 font-title text-title-lg text-dark-on-surface">No matching hardware found</h2>
+          <p class="mb-gutter-md font-body text-body-md text-dark-on-surface-variant">Try clearing the search term or switching back to All Gear.</p>
+          <button type="button" onclick="document.getElementById('shopReset').click()" class="nf-btn nf-btn-primary px-5 py-2.5">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service strip -->
+    <section class="border-y border-dark-outline-variant bg-dark-surface-container-low">
+      <div class="mx-auto grid max-w-page grid-cols-1 gap-gutter-lg px-gutter-md py-gutter-lg sm:grid-cols-2 lg:grid-cols-4 lg:px-page-margin">
+        <div class="flex items-center gap-3"><span class="material-symbols-outlined text-headline-md text-dark-secondary" aria-hidden="true">local_shipping</span><div><p class="font-label text-label-lg text-dark-on-surface">Free Express Over EGP 2,500</p><p class="font-body text-label-sm text-dark-on-surface-variant">Tracked worldwide</p></div></div>
+        <div class="flex items-center gap-3"><span class="material-symbols-outlined text-headline-md text-dark-secondary" aria-hidden="true">verified_user</span><div><p class="font-label text-label-lg text-dark-on-surface">Lifetime Guarantee</p><p class="font-body text-label-sm text-dark-on-surface-variant">Defect coverage</p></div></div>
+        <div class="flex items-center gap-3"><span class="material-symbols-outlined text-headline-md text-dark-secondary" aria-hidden="true">replay</span><div><p class="font-label text-label-lg text-dark-on-surface">30-Day Returns</p><p class="font-body text-label-sm text-dark-on-surface-variant">No restocking fee</p></div></div>
+        <div class="flex items-center gap-3"><span class="material-symbols-outlined text-headline-md text-dark-secondary" aria-hidden="true">support_agent</span><div><p class="font-label text-label-lg text-dark-on-surface">24/7 Engineer Support</p><p class="font-body text-label-sm text-dark-on-surface-variant">Real hardware people</p></div></div>
+      </div>
+    </section>
+
+    <!-- Help CTA -->
+    <section class="bg-dark-background py-gutter-xl lg:py-section">
+      <div class="mx-auto flex max-w-page flex-col items-start justify-between gap-gutter-lg rounded-md border border-dark-outline-variant bg-dark-surface-container p-gutter-lg lg:flex-row lg:items-center lg:px-gutter-xl">
+        <div>
+          <p class="mb-1 font-mono text-mono-sm text-dark-secondary">NOT SURE WHAT FITS?</p>
+          <h2 class="font-headline text-headline-lg-mobile text-dark-on-surface lg:text-headline-md">Talk to an engineer before you buy.</h2>
+          <p class="mt-1 font-body text-body-md text-dark-on-surface-variant">We match switches, sensors, and acoustic profiles to the way you actually work and play.</p>
+        </div>
+        <a href="index.html#support" class="nf-btn nf-btn-secondary shrink-0">Get Setup Advice <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="nf-footer"></div>
+  <div id="nf-overlays"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const state = {
+        category: params.get('category') || 'all',
+        query: (params.get('q') || '').trim(),
+        sort: params.get('sort') || 'featured',
+      };
+
+      const grid = document.getElementById('shopGrid');
+      const empty = document.getElementById('shopEmpty');
+      const count = document.getElementById('shopCount');
+      const search = document.getElementById('shopSearch');
+      const sort = document.getElementById('shopSort');
+      const reset = document.getElementById('shopReset');
+
+      if (search) search.value = state.query;
+      if (sort) sort.value = state.sort;
+
+      function syncUrl() {
+        const next = new URLSearchParams();
+        if (state.category !== 'all') next.set('category', state.category);
+        if (state.query) next.set('q', state.query);
+        if (state.sort !== 'featured') next.set('sort', state.sort);
+        const qs = next.toString();
+        try {
+          window.history.replaceState(null, '', qs ? 'shop.html?' + qs : 'shop.html');
+        } catch (error) {
+          /* file:// in some browsers blocks replaceState */
+        }
+      }
+
+      function matches(product) {
+        const inCategory =
+          state.category === 'all' ||
+          (state.category === 'curated'
+            ? Boolean(product.curated)
+            : product.category === state.category);
+        if (!inCategory) return false;
+        if (!state.query) return true;
+        const haystack = [product.name, product.spec, product.category, product.description]
+          .join(' ')
+          .toLowerCase();
+        return state.query.toLowerCase().split(/\s+/).every((term) => haystack.includes(term));
+      }
+
+      function sortList(list) {
+        const copy = list.slice();
+        if (state.sort === 'price-asc') copy.sort((a, b) => a.price - b.price);
+        else if (state.sort === 'price-desc') copy.sort((a, b) => b.price - a.price);
+        else if (state.sort === 'rating') copy.sort((a, b) => Number(b.rating) - Number(a.rating));
+        return copy;
+      }
+
+      function render() {
+        const stat = document.getElementById('shopStatProducts');
+        if (stat) stat.textContent = String(window.NF.products.length).padStart(2, '0');
+        const filtered = sortList(window.NF.products.filter(matches));
+        if (count) {
+          count.textContent =
+            'Showing ' + filtered.length + ' of ' + window.NF.products.length + ' products';
+        }
+        if (reset) reset.classList.toggle('hidden', state.category === 'all' && !state.query && state.sort === 'featured');
+
+        document.querySelectorAll('[data-shop-category]').forEach((button) => {
+          button.classList.toggle('is-active', button.dataset.shopCategory === state.category);
+        });
+
+        if (!filtered.length) {
+          if (grid) grid.innerHTML = '';
+          if (empty) empty.classList.remove('hidden');
+          return;
+        }
+        if (empty) empty.classList.add('hidden');
+        if (grid) grid.innerHTML = filtered.map((product) => window.NF.productCard(product)).join('');
+        syncUrl();
+      }
+
+      document.querySelectorAll('[data-shop-category]').forEach((button) => {
+        button.addEventListener('click', () => {
+          state.category = button.dataset.shopCategory;
+          render();
+        });
+      });
+
+      if (search) {
+        search.addEventListener('input', () => {
+          state.query = search.value.trim();
+          render();
+        });
+      }
+
+      if (sort) {
+        sort.addEventListener('change', () => {
+          state.sort = sort.value;
+          render();
+        });
+      }
+
+      if (reset) {
+        reset.addEventListener('click', () => {
+          state.category = 'all';
+          state.query = '';
+          state.sort = 'featured';
+          if (search) search.value = '';
+          if (sort) sort.value = 'featured';
+          render();
+        });
+      }
+
+      render();
+    })();
+  </script>
+</body>
+</html>

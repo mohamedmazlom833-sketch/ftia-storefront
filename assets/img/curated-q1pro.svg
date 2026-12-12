@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Keychron Q1 Pro 75 percent mechanical keyboard technical render">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E2025"/><stop offset="1" stop-color="#0C0E13"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A4D55"/><stop offset="1" stop-color="#1B1D22"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF6B1A" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B1A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#45474C" stroke-opacity=".22" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#grid)"/>
+  <ellipse cx="400" cy="450" rx="330" ry="230" fill="url(#glow)"/>
+  <rect x="108" y="286" width="584" height="258" rx="20" fill="url(#case)" stroke="#5A5D64" stroke-width="2"/>
+  <rect x="128" y="306" width="544" height="218" rx="10" fill="#111318"/>
+  <g fill="#2C2F36" stroke="#45474C" stroke-width="1">
+    <rect x="142" y="320" width="44" height="38" rx="5" fill="#FF6B1A" stroke="#FF6B1A"/><rect x="192" y="320" width="44" height="38" rx="5"/><rect x="242" y="320" width="44" height="38" rx="5"/><rect x="292" y="320" width="44" height="38" rx="5"/><rect x="342" y="320" width="44" height="38" rx="5"/><rect x="392" y="320" width="44" height="38" rx="5"/><rect x="442" y="320" width="44" height="38" rx="5"/><rect x="492" y="320" width="44" height="38" rx="5"/><rect x="542" y="320" width="44" height="38" rx="5"/><rect x="592" y="320" width="54" height="38" rx="5"/>
+    <rect x="142" y="366" width="58" height="38" rx="5"/><rect x="206" y="366" width="44" height="38" rx="5"/><rect x="256" y="366" width="44" height="38" rx="5"/><rect x="306" y="366" width="44" height="38" rx="5"/><rect x="356" y="366" width="44" height="38" rx="5"/><rect x="406" y="366" width="44" height="38" rx="5"/><rect x="456" y="366" width="44" height="38" rx="5"/><rect x="506" y="366" width="44" height="38" rx="5"/><rect x="556" y="366" width="90" height="38" rx="5" fill="#FF6B1A" stroke="#FF6B1A"/>
+    <rect x="142" y="412" width="70" height="38" rx="5"/><rect x="218" y="412" width="44" height="38" rx="5"/><rect x="268" y="412" width="44" height="38" rx="5"/><rect x="318" y="412" width="44" height="38" rx="5"/><rect x="368" y="412" width="44" height="38" rx="5"/><rect x="418" y="412" width="44" height="38" rx="5"/><rect x="468" y="412" width="44" height="38" rx="5"/><rect x="518" y="412" width="128" height="38" rx="5"/>
+    <rect x="142" y="458" width="54" height="34" rx="5"/><rect x="202" y="458" width="54" height="34" rx="5"/><rect x="262" y="458" width="54" height="34" rx="5"/><rect x="322" y="458" width="210" height="34" rx="5"/><rect x="538" y="458" width="54" height="34" rx="5" fill="#FF6B1A" stroke="#FF6B1A"/><rect x="598" y="458" width="48" height="34" rx="5"/>
+  </g>
+  <circle cx="628" cy="264" r="30" fill="#2C2F36" stroke="#5A5D64" stroke-width="2"/>
+  <circle cx="628" cy="264" r="12" fill="#FF6B1A"/>
+  <rect x="108" y="544" width="584" height="7" rx="3.5" fill="#00A2E6" opacity=".6"/>
+  <text x="58" y="716" fill="#8F9097" font-family="monospace" font-size="18" letter-spacing="3">KEYCHRON Q1 PRO / QMK + VIA</text>
+  <text x="58" y="744" fill="#00A2E6" font-family="monospace" font-size="14" letter-spacing="3">REAL-WORLD PICK · $199.99</text>
+  <text x="742" y="744" fill="#FF6B1A" font-family="monospace" font-size="14" letter-spacing="3" text-anchor="end">FTIA SELECTS</text>
+</svg>

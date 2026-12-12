@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="FTIA CNC mechanical keyboard technical render">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E2025"/><stop offset="1" stop-color="#0C0E13"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A4D55"/><stop offset="1" stop-color="#1B1D22"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF6B1A" stop-opacity=".32"/><stop offset="1" stop-color="#FF6B1A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#45474C" stroke-opacity=".22" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#grid)"/>
+  <ellipse cx="400" cy="440" rx="330" ry="230" fill="url(#glow)"/>
+  <rect x="118" y="280" width="564" height="250" rx="18" fill="url(#case)" stroke="#5A5D64" stroke-width="2"/>
+  <rect x="138" y="300" width="524" height="210" rx="10" fill="#111318"/>
+  <g fill="#2C2F36" stroke="#45474C" stroke-width="1">
+    <rect x="152" y="314" width="46" height="42" rx="5"/><rect x="206" y="314" width="46" height="42" rx="5"/><rect x="260" y="314" width="46" height="42" rx="5"/><rect x="314" y="314" width="46" height="42" rx="5"/><rect x="368" y="314" width="46" height="42" rx="5"/><rect x="422" y="314" width="46" height="42" rx="5"/><rect x="476" y="314" width="46" height="42" rx="5"/><rect x="530" y="314" width="46" height="42" rx="5"/><rect x="584" y="314" width="58" height="42" rx="5" fill="#FF6B1A" stroke="#FF6B1A"/>
+    <rect x="152" y="364" width="64" height="42" rx="5"/><rect x="224" y="364" width="46" height="42" rx="5"/><rect x="278" y="364" width="46" height="42" rx="5"/><rect x="332" y="364" width="46" height="42" rx="5"/><rect x="386" y="364" width="46" height="42" rx="5"/><rect x="440" y="364" width="46" height="42" rx="5"/><rect x="494" y="364" width="46" height="42" rx="5"/><rect x="548" y="364" width="94" height="42" rx="5"/>
+    <rect x="152" y="414" width="78" height="42" rx="5"/><rect x="238" y="414" width="46" height="42" rx="5"/><rect x="292" y="414" width="46" height="42" rx="5"/><rect x="346" y="414" width="46" height="42" rx="5"/><rect x="400" y="414" width="46" height="42" rx="5"/><rect x="454" y="414" width="46" height="42" rx="5"/><rect x="508" y="414" width="46" height="42" rx="5"/><rect x="562" y="414" width="80" height="42" rx="5" fill="#FF6B1A" stroke="#FF6B1A"/>
+    <rect x="152" y="464" width="58" height="34" rx="5"/><rect x="218" y="464" width="58" height="34" rx="5"/><rect x="284" y="464" width="58" height="34" rx="5"/><rect x="350" y="464" width="226" height="34" rx="5"/><rect x="584" y="464" width="58" height="34" rx="5"/>
+  </g>
+  <rect x="118" y="530" width="564" height="8" rx="4" fill="#00A2E6" opacity=".65"/>
+  <text x="56" y="736" fill="#8F9097" font-family="monospace" font-size="18" letter-spacing="4">KF-80 / CNC 6063 ALUMINUM</text>
+  <text x="744" y="736" fill="#FF6B1A" font-family="monospace" font-size="18" letter-spacing="4" text-anchor="end">FTIA</text>
+</svg>
