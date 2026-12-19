@@ -21,7 +21,7 @@
       fallback: 'assets/img/fallback-builder.svg',
     },
     exploded: {
-      src: 'assets/img/fallback-exploded.svg',
+      src: 'assets/img/keyboard-exploded.jpg',
       fallback: 'assets/img/fallback-exploded.svg',
     },
     mouse: photo('apex-g502', 'assets/img/fallback-mouse.svg'),
