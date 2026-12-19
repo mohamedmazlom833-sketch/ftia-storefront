@@ -27,7 +27,7 @@ pages below plus shared assets in `assets/`.
 
 - `assets/js/tailwind-config.js` — Tailwind theme extension generated from the design-system tokens.
 - `assets/css/site.css` — shared shell styles, focus states, motion, cart drawer, toast, card and configurator states.
-- `assets/js/data.js` — the nineteen-product catalog, including six curated real-world picks and five console products, plus categories, specs, galleries, and the fallback image map.
+- `assets/js/data.js` — the thirty-four-product catalog, including six curated real-world picks, seven phones, and five console products, plus categories, specs, galleries, and the fallback image map.
 - `assets/js/site.js` — header/footer/cart injection, localStorage cart, product cards, search, toasts, and UI helpers.
 - `assets/img/` — FTIA brand logo, fallback artwork, styleguide illustration, and the studio product photography.
 - `assets/img/products/` — one normalised 1000×1000 studio photo per desktop product plus a close-up detail crop used as the second gallery image.
@@ -60,7 +60,7 @@ December-2026 prices:
 | --- | --- | --- |
 | Logitech G502 X | Mice | EGP 4,000 |
 | Keychron Q1 Pro | Keyboards | EGP 10,000 |
-| Apple iPhone 16 (128 GB) | Phones | EGP 34,950 |
+| Apple iPhone 17 Pro (256 GB) | Phones | EGP 89,999 |
 | Audioengine A2+ | Speakers | EGP 13,450 |
 | Sony WH-1000XM5 | Headphones | EGP 15,000 |
 | Razer Viper V3 Pro | Mice | EGP 8,000 |
@@ -69,6 +69,40 @@ They appear in a dedicated homepage section and under the **Curated Picks**
 filter on the shop page (`shop.html?category=curated`). Each card and detail
 page uses the studio photography supplied in the project folder, normalised to a
 square 1000×1000 frame with a matching background fill.
+
+## Phone lineup
+
+Every phone photo supplied in the project root is used in the catalog:
+
+| Product | Price | Source photo |
+| --- | --- | --- |
+| Apple iPhone Fold (256 GB) | EGP 129,999 | `images (10).jpg` |
+| Apple iPhone 17 Pro (256 GB) | EGP 89,999 | `images (11).jpg` |
+| Samsung Galaxy A06 (128 GB) | EGP 6,499 | `images (12).jpg` |
+| OPPO Reno12 Pro 5G (512 GB) | EGP 34,999 | `images (13).jpg` |
+| OnePlus Nord CE 3 Lite 5G (256 GB) | EGP 14,999 | `images (14).jpg` |
+| Xiaomi Redmi 13C + Buds (128 GB) | EGP 7,999 | `images (15).jpg` |
+| Infinix Hot 50i (256 GB) | EGP 6,999 | `images (16).jpg` |
+
+The fictional NovaPhone 16 has been removed; the former `phone-nova16` slot is now
+the iPhone Fold and the former iPhone 16 entry now carries the iPhone 17 Pro photo.
+
+## Additional catalog photos
+
+The remaining product photos in the project root are also in the catalog:
+
+| Product | Category | Price | Source photo |
+| --- | --- | --- | --- |
+| Party 200 RGB Speaker | Speakers | EGP 12,999 | `images (1).jpg` |
+| Cube Mini Speaker Pair | Speakers | EGP 3,999 | `images (2).jpg` |
+| Retro Tower Speaker Pair | Speakers | EGP 17,999 | `images (3).jpg` |
+| Redmi Wireless Headphones | Headphones | EGP 4,499 | `images (5).jpg` |
+| Beats Solo3 Wireless | Headphones | EGP 9,999 | `images (7).jpg` |
+| Aurora RGB Gaming Headset | Headphones | EGP 3,499 | `images (9).jpg` |
+| Microsoft Arc Wireless Mouse | Mice | EGP 4,499 | `images (19).jpg` |
+| Nightfall TKL RGB Keyboard | Keyboards | EGP 4,499 | `images (22).jpg` |
+| Aurora 98 RGB Keyboard | Keyboards | EGP 5,999 | `images (23).jpg` |
+| Strike Pad RGB Keypad | Keyboards | EGP 2,999 | `images (24).jpg` |
 
 ## Console shelf
 
